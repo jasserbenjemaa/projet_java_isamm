@@ -1,0 +1,1 @@
+utiliser la commande de execution java -cp "src;lib\itextpdf-5.5.13.jar" Main depuis la route principale 
